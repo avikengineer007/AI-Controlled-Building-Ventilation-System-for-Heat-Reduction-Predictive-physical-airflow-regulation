@@ -1,0 +1,2 @@
+# AI-Controlled-Building-Ventilation-System-for-Heat-Reduction-Predictive-physical-airflow-regulation
+AI-controlled 2-zone ventilation system that forecasts indoor heat build-up (10–30 min ahead) and uses constrained MPC + enthalpy checks to regulate 12V PWM fans and servo dampers ahead of time, cutting fan energy vs. thermostats. Includes ESP32-S3 firmware, deterministic safety layer, thermal simulator, FastAPI dashboard, and TLS MQTT.
